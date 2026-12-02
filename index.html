@@ -1242,7 +1242,7 @@
 
         <!-- URGENCY BAR -->
         <div class="urgency-bar">
-            ⚡ Oferta relâmpago — válida apenas HOJE 24/10/2026
+            ⚡ Oferta relâmpago — válida apenas HOJE <span id="offer-date"></span>
         </div>
 
         <!-- HERO -->
@@ -1648,6 +1648,9 @@
     </div>
 
     <script>
+        const offerDate = new Date();
+        document.getElementById('offer-date').textContent = offerDate.toLocaleDateString('pt-BR');
+
         // Carousel click-to-scroll
         document.querySelectorAll('.carousel .carousel-item').forEach(item => {
             item.addEventListener('click', (e) => {
